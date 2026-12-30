@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Toolsagenticai/ai-x402-mcp-wrapper",
+  "description": "Thin MCP stdio-to-HTTP wrapper and remote MCP server for Toolsagenticai x402.",
+  "repository": {
+    "url": "https://github.com/Toolsagenticai/ai-x402-mcp-wrapper",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://toolsagenticai.my.id/mcp"
+    }
+  ]
+}
