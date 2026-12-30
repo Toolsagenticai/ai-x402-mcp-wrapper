@@ -1,0 +1,6 @@
+[project]
+name = "ai-x402-mcp-wrapper"
+version = "0.1.0"
+description = "Thin stdio-to-HTTP MCP wrapper for Toolsagenticai X402 server"
+requires-python = ">=3.10"
+dependencies = []
